@@ -43,3 +43,12 @@ auditoria de decisões; testes ampliados para 30.
   com mapa do site, infraestrutura web/PWA/APK, negócio, verificação,
   LGPD e pendências declaradas.
 - **Testes:** 36 automatizados verdes; build do Worker gerando.
+
+## 0.5.0 — motorista longe (locomoção)
+
+- Fluxo “motorista longe”: acima de 3 km do embarque, locomoção de
+  R$ 2,50/km (mínimo R$ 10,00), integral ao motorista, validada por ele
+  no aceite e confirmada expressamente pelo passageiro em botão próprio.
+- Recusa/desistência reabre a corrida sem custo e exclui esse motorista
+  dela; ganhos e pagamento incluem a locomoção confirmada.
+- Schema v4 com migração automática; 41 testes automatizados.

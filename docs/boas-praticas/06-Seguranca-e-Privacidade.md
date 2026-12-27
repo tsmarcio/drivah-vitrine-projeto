@@ -45,3 +45,12 @@ registrados por versão.
 - Transparência em evidência (`#/fiscalizacao`): composição do preço,
   abertura interna da Taxa, estado do seguro sem apólice inventada e
   alíquota municipal declarada como a conferir na norma vigente.
+
+## Segurança 0.5.0 — motorista longe (locomoção)
+
+- Distância e valor da locomoção são calculados no servidor; o aparelho
+  não manda preço. Telefone dos participantes só aparece depois que o
+  passageiro confirma a locomoção.
+- Cobrança só com aceite expresso do passageiro, registrado com
+  distância, valor, validação do motorista e confirmação/recusa na
+  trilha de auditoria — evidência para fiscalização e disputas.

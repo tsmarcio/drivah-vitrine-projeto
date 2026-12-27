@@ -48,7 +48,7 @@ Uma plataforma que conecta os dois lados em tempo real:
 ### Para o cliente
 
 - Cadastro e login, com os **veículos próprios** cadastrados (modelo, placa e cor).
-- Solicitação com **busca de endereço, mapa real, rota, distância e preço automáticos** — referência de R$ 15,00 + R$ 2,50/km, mínimo de R$ 35,00; total com Taxa e Seguro (12 km = R$ 51,75). Corrida para agora ou agendada.
+- Solicitação com **busca de endereço, mapa real, rota, distância e preço automáticos** — referência de R$ 15,00 + R$ 2,50/km, mínimo de R$ 35,00; total com Taxas e Seguro (12 km = R$ 51,75); motorista longe (mais de 3 km) tem locomoção validada por ele e confirmada pelo passageiro. Corrida para agora ou agendada.
 - **Código de segurança** de 4 dígitos para conferir o motorista ao embarcar.
 - Acompanhamento da corrida por etapas, **compartilhar corrida**, botão de emergência e contato com o motorista.
 - Histórico de corridas, avaliação do motorista e suporte dentro do aplicativo.
@@ -62,7 +62,7 @@ Uma plataforma que conecta os dois lados em tempo real:
 - **Corridas disponíveis** ordenadas da mais perto para a mais longe, com valor, distância e carro do cliente antes de aceitar.
 - **Aceite único:** a corrida sai da lista dos outros no instante em que é aceita.
 - Etapas guiadas: a caminho, chegou ao local, dirigindo o carro do cliente, chegou ao destino.
-- **Ganhos** de hoje, da semana e do mês, histórico e suporte — **80% do valor da corrida, integral** — Taxas e Seguro são pagos pelo passageiro por cima e não saem do bolso do motorista.
+- **Ganhos** de hoje, da semana e do mês, histórico e suporte — **80% do valor da corrida, integral** — Taxas e Seguro são pagos pelo passageiro por cima e não saem do bolso do motorista; locomoção confirmada também é integral, separada nos ganhos.
 
 ### Pagamento
 
@@ -99,7 +99,7 @@ Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Juríd
 
 ## Tecnologias
 
-Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **36 testes automatizados** cobrindo preço 80/30/5, contas, corridas, aceite único, pagamento, suporte, verificação, LGPD, Piloto Fechado e fiscalização.
+Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **41 testes automatizados** cobrindo preço 80/30/5, locomoção do motorista longe, contas, corridas, aceite único, pagamento, suporte, verificação, LGPD, Piloto Fechado e fiscalização.
 
 ## Arquitetura
 
@@ -140,3 +140,15 @@ O preço é calculado no servidor, nunca na tela. Cada usuário enxerga apenas a
 ## Autor
 
 **Márcio Teles** · [Portfólio](https://tsmarcio.github.io/powerbi-portfolio/)
+
+
+## 🚗 Motorista longe (locomoção)
+
+Se o motorista estiver a mais de 3 km do embarque, a locomoção é de
+**R$ 2,50/km até o passageiro, mínimo de R$ 10,00**, integral para o
+motorista. Ele valida o valor ao aceitar e o passageiro confirma em botão
+próprio (“Motorista longe. Deseja ele assim mesmo?”), vendo
+Corrida/Taxas/Seguro/Locomoção/Total, sem porcentagens. Recusou, a corrida
+reabre sem custo e esse motorista não recebe a mesma corrida de novo.
+Exemplo: motorista a 6 km → locomoção de R$ 15,00; total de 12 km vai a
+**R$ 66,75** e o motorista recebe **R$ 51,00**.

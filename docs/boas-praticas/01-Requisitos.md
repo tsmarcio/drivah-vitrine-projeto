@@ -63,3 +63,15 @@ aceita corridas, com bloqueio no servidor.
   LGPD obrigatório, anti-spam e lista restrita ao admin.
 - Página pública de Mapeamento e Fiscalização com mapa do site,
   infraestrutura, negócio e pendências honestas.
+
+## Requisitos 0.5.0 — motorista longe (locomoção)
+
+- Distância motorista→embarque calculada no servidor; acima de 3 km,
+  locomoção de R$ 2,50/km (mínimo R$ 10,00), integral ao motorista.
+- Aceite longe exige validação expressa do motorista (distância e valor
+  exibidos antes) e confirmação expressa do passageiro em botão próprio,
+  com Corrida/Taxas/Seguro/Locomoção/Total e sem porcentagens.
+- Sem confirmação, nenhum valor de locomoção entra no total; recusa ou
+  desistência reabre a corrida e exclui esse motorista dela.
+- Registro auditável: distância, valor, quem validou, quando, e
+  confirmação/recusa do passageiro.

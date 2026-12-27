@@ -45,3 +45,14 @@ documentos, aprovação/reprovação e revogação de consentimento.
   ganhos somando só os 80%, piloto gravando sem login com consentimento,
   duplicado sem duplicar, admin listando interessados e fiscalização/
   piloto acessíveis nas rotas dos dois aplicativos.
+
+## Testes 0.5.0 — motorista longe (locomoção)
+
+- Regra: 6 km = R$ 15,00; 2 km não cobra; 3,2 km = mínimo de R$ 10,00.
+- API: perto aceita direto; longe sem validação recebe 409; validando,
+  fica aguardando o passageiro com total ainda sem locomoção; recusa
+  reabre e exclui o motorista; confirmação soma ao total, o Mercado Pago
+  cobra R$ 66,75 no exemplo de 12 km e os ganhos separam
+  R$ 36,00 de corrida + R$ 15,00 de locomoção.
+- Migração v4 testada em banco antigo: corridas preservadas e novo
+  status aceito. Total: **41 testes**.

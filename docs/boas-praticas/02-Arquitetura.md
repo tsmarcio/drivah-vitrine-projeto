@@ -48,3 +48,16 @@ manual declarada enquanto não houver provedor contratado.
   real e demonstração; `docs/MAPEAMENTO-E-FISCALIZACAO.md` é a versão em
   documento. API pública `POST /api/pilot-signups` e lista admin
   `GET /api/admin/pilot-signups`.
+
+## Arquitetura 0.5.0 — motorista longe (locomoção)
+
+- Schema v4: `rides` ganha colunas de locomoção (distância, valor,
+  status, validação e confirmação/recusa) e o status
+  `aguardando_locomocao`; migração idempotente reconstrói a tabela em
+  bancos antigos preservando corridas e valores.
+- Servidor calcula distância (haversine da localização do motorista até
+  a origem) e valor; aceite atômico preservado. API nova:
+  `POST /api/rides/:id/locomotion-response` (passageiro confirma/recusa).
+- A locomoção só soma em `preco_centavos`/`total_centavos` após a
+  confirmação; ganhos somam 80% da corrida + locomoção confirmada,
+  separados na resposta e na tela.

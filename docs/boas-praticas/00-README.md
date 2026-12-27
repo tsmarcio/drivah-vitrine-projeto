@@ -51,3 +51,15 @@ Próximos passos declarados: piloto fechado com motoristas de confiança, verifi
   (alíquota municipal a conferir na norma vigente; seguro ainda sem
   apólice contratada).
 - **36 testes automatizados** verdes.
+
+## Atualização 0.5.0 — motorista longe (locomoção)
+
+- Acima de 3 km até o embarque: locomoção de R$ 2,50/km, mínimo
+  R$ 10,00, integral para o motorista, além dos 80% da corrida.
+- O motorista valida distância e valor ao aceitar; a corrida fica
+  `aguardando_locomocao` e só fecha com a confirmação expressa do
+  passageiro (“Motorista longe. Deseja ele assim mesmo?”).
+- Recusa do passageiro ou desistência do motorista reabre a corrida sem
+  custo; esse motorista não recebe a mesma corrida de novo.
+- Exemplo: 6 km = R$ 15,00; total de 12 km = R$ 66,75; motorista recebe
+  R$ 51,00. **41 testes automatizados** verdes.

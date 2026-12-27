@@ -42,9 +42,20 @@ Motorista (celular) --/    (contas, veículos,     (corridas, ganhos,
 
 ## Atualização 0.4.0 — preço 80/30/5, Piloto Fechado e fiscalização
 
-Preço com composição gravada por corrida (motorista 80% integral, Taxa
-30% mostrada só como “Taxa” ao passageiro, Seguro 5% separado; total é a
+Preço com composição gravada por corrida (motorista 80% do valor da corrida, integral, Taxas
+30% mostradas só como “Taxas” ao passageiro, Seguro 5% separado; total é a
 soma dos componentes). Aba **Piloto Fechado (preferencial)** com interesse
 sem login e consentimento LGPD. **Mapeamento e Fiscalização** em evidência
 no aplicativo e em `MAPEAMENTO-E-FISCALIZACAO.md`, com pendências
-declaradas (alíquota municipal a conferir; seguro a contratar). 36 testes.
+declaradas (alíquota municipal a conferir; seguro a contratar). 41 testes.
+
+
+## Atualização 0.5.0 — motorista longe (locomoção)
+
+Acima de 3 km até o embarque, locomoção de R$ 2,50/km (mínimo R$ 10,00),
+integral para o motorista, calculada no servidor. O motorista valida o
+valor ao aceitar; a corrida fica aguardando e só fecha com a confirmação
+expressa do passageiro em botão próprio. Recusa reabre a corrida sem
+custo e exclui esse motorista dela. Exemplo: 6 km = R$ 15,00; total de
+12 km = R$ 66,75; motorista recebe R$ 51,00. Ganhos separam corrida e
+locomoção. 41 testes.

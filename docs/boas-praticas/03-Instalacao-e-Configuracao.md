@@ -40,3 +40,12 @@ protegida; aprovações e reprovações ficam registradas com motivo.
   primeira requisição. `npm test` roda **36 testes**. Conferir no ar:
   `#/piloto`, `#/fiscalizacao` e uma solicitação de 12 km mostrando
   Corrida R$ 36,00 + Taxa R$ 13,50 + Seguro R$ 2,25 = R$ 51,75.
+
+## Instalação 0.5.0 — motorista longe (locomoção)
+
+- Sem variável nova: a migração do banco (schema v4) roda sozinha na
+  primeira requisição, preservando corridas antigas. `npm test` roda
+  **41 testes**. Conferir no ar: motorista a 6 km do embarque vê
+  “Você recebe de locomoção: R$ 15,00”, valida, e o passageiro vê o
+  botão “Motorista longe (6,0 km). Deseja ele assim mesmo?” com total
+  de R$ 66,75 numa corrida de 12 km.

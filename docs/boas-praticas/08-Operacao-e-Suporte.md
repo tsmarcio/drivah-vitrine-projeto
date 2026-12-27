@@ -45,3 +45,11 @@ CNH), aprova ou reprova com motivo, e acompanha vencimentos de CNH.
   da Prefeitura do RJ e autorizações aplicáveis, contratar o seguro da
   operação e completar os dados jurídicos no futuro, como declarado em
   Mapeamento e Fiscalização.
+
+## Operação 0.5.0 — motorista longe (locomoção)
+
+- Repasse ao motorista: 80% da corrida + locomoção confirmada, integrais
+  e separados no painel de ganhos para fechamento.
+- Disputa de locomoção: conferir no registro da corrida a distância, o
+  valor validado pelo motorista e a confirmação expressa do passageiro;
+  sem confirmação, nada foi cobrado.

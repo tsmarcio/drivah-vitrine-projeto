@@ -45,3 +45,15 @@ o motivo aparece na tela para corrigir e reenviar.
   inicial; preencha o interesse sem precisar de conta.
 - **Mapeamento e Fiscalização:** página aberta que explica o site, a
   infraestrutura, o preço e o que ainda falta, sem maquiagem.
+
+## Manual 0.5.0 — motorista longe (locomoção)
+
+- **Motorista:** se o cliente estiver a mais de 3 km, a corrida mostra a
+  distância e “Você recebe de locomoção: R$ X”, integral além dos 80% da
+  corrida. Toque em **Aceitar e validar locomoção** e aguarde o
+  passageiro confirmar; se demorar, desista e a corrida reabre.
+- **Passageiro:** aparece “🚗 Motorista longe (X km). Deseja ele assim
+  mesmo?” com Corrida/Taxas/Seguro/Locomoção/Total. **Sim, pode vir**
+  fecha a corrida com a locomoção no total; **Não, aguardar outro**
+  reabre a busca sem custo.
+- **Ganhos:** corrida e locomoção aparecem separados, hoje e no mês.
