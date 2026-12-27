@@ -38,8 +38,8 @@ CNH), aprova ou reprova com motivo, e acompanha vencimentos de CNH.
 
 - Acompanhar interessados do Piloto Fechado no admin e chamar primeiro a
   lista preferencial, começando por motoristas de confiança verificados.
-- Repasse ao motorista: 80% integral registrado por corrida (ganhos no
-  painel); operação/repasse manual até automatizar. Taxa e Seguro ficam
+- Repasse ao motorista: parte integral dele registrada por corrida (ganhos no
+  painel); operação/repasse manual até automatizar. Taxas e Seguro ficam
   registrados por corrida para fechamento e fiscalização.
 - Antes de operar comercialmente: conferir a alíquota municipal vigente
   da Prefeitura do RJ e autorizações aplicáveis, contratar o seguro da
@@ -48,7 +48,7 @@ CNH), aprova ou reprova com motivo, e acompanha vencimentos de CNH.
 
 ## Operação 0.5.0 — motorista longe (locomoção)
 
-- Repasse ao motorista: 80% da corrida + locomoção confirmada, integrais
+- Repasse ao motorista: parte integral da corrida + locomoção confirmada, integrais
   e separados no painel de ganhos para fechamento.
 - Disputa de locomoção: conferir no registro da corrida a distância, o
   valor validado pelo motorista e a confirmação expressa do passageiro;

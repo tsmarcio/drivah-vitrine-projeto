@@ -38,8 +38,8 @@ o motivo aparece na tela para corrigir e reenviar.
 
 ## Manual 0.4.0 — preço, piloto e fiscalização
 
-- Ao solicitar e ao pagar, o passageiro vê **Corrida + Taxa + Seguro =
-  Total** (12 km = R$ 51,75). O motorista vê **“Você recebe”** com os 80%
+- Ao solicitar e ao pagar, o passageiro vê **Corrida + Taxas + Seguro =
+  Total**. O motorista vê **“Você recebe”** com a maior parte da corrida, integral
   integrais nas corridas disponíveis, na corrida e nos ganhos.
 - **Piloto Fechado (preferencial):** aba em destaque no menu e na tela
   inicial; preencha o interesse sem precisar de conta.
@@ -48,8 +48,7 @@ o motivo aparece na tela para corrigir e reenviar.
 
 ## Manual 0.5.0 — motorista longe (locomoção)
 
-- **Motorista:** se o cliente estiver a mais de 3 km, a corrida mostra a
-  distância e “Você recebe de locomoção: R$ X”, integral além dos 80% da
+- **Motorista:** se o cliente estiver longe, a corrida mostra a distância e o valor da locomoção, integral além da parte dele na
   corrida. Toque em **Aceitar e validar locomoção** e aguarde o
   passageiro confirmar; se demorar, desista e a corrida reabre.
 - **Passageiro:** aparece “🚗 Motorista longe (X km). Deseja ele assim

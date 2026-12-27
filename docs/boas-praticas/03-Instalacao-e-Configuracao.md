@@ -13,7 +13,7 @@
 
 ## Configurações do produto
 
-- **Preço:** base R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00.
+- **Preço:** calculado no servidor a partir da distância.
 - **Mapa:** busca de endereço e rota com serviços abertos de mapa.
 - **Pagamento:** Pix e cartão pelo Mercado Pago Checkout Pro, com confirmação automática; pagamento direto como alternativa.
 - **Aplicativo:** instalável como PWA; estrutura pronta para gerar APK com Capacitor apontando para o mesmo sistema online.
@@ -38,14 +38,12 @@ protegida; aprovações e reprovações ficam registradas com motivo.
 
 - Sem variável nova: a migração do banco (schema v3) roda sozinha na
   primeira requisição. `npm test` roda **36 testes**. Conferir no ar:
-  `#/piloto`, `#/fiscalizacao` e uma solicitação de 12 km mostrando
-  Corrida R$ 36,00 + Taxa R$ 13,50 + Seguro R$ 2,25 = R$ 51,75.
+  `#/piloto`, `#/fiscalizacao` e uma solicitação mostrando Corrida + Taxas + Seguro = Total.
 
 ## Instalação 0.5.0 — motorista longe (locomoção)
 
 - Sem variável nova: a migração do banco (schema v4) roda sozinha na
   primeira requisição, preservando corridas antigas. `npm test` roda
-  **41 testes**. Conferir no ar: motorista a 6 km do embarque vê
-  “Você recebe de locomoção: R$ 15,00”, valida, e o passageiro vê o
+  **41 testes**. Conferir no ar: motorista longe do embarque vê o valor da locomoção, valida, e o passageiro vê o
   botão “Motorista longe (6,0 km). Deseja ele assim mesmo?” com total
-  de R$ 66,75 numa corrida de 12 km.
+  com locomoção somada.

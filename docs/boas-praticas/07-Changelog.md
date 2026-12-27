@@ -13,7 +13,7 @@
 
 - As 9 telas em preto e amarelo a partir do desenho do produto: Inicial, Login, Cadastro, Solicitar Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e Suporte.
 - Fluxo completo em demonstração local, claramente identificado na tela.
-- Preço definido: base R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00.
+- Preço calculado no servidor a partir da distância.
 - Estrutura instalável (PWA) e preparada para APK.
 
 ## Origem do projeto
@@ -32,11 +32,10 @@ auditoria de decisões; testes ampliados para 30.
 
 ## 0.4.0 — 27/12/2026
 
-- **Preço 80/30/5:** motorista 80% integral, Taxa 30% (20% aplicativo +
-  10% Prefeitura do RJ na abertura interna) e Seguro 5% sobre a
-  referência (base R$ 15 + R$ 2,50/km, mínimo R$ 35). 12 km: total
-  R$ 51,75. Composição gravada por corrida; pagamento cobra o total;
-  ganhos somam os 80%.
+- **Preço com composição:** motorista com a maior parte, integral; Taxas
+  e Seguro por cima do passageiro, com abertura interna restrita à
+  administração/fiscalização. Composição gravada por corrida; pagamento
+  cobra o total; ganhos somam a parte integral do motorista.
 - **Aba Piloto Fechado (preferencial)** com formulário de interesse,
   consentimento LGPD, anti-spam e lista no admin.
 - **Mapeamento e Fiscalização** em evidência: tela pública e documento
@@ -46,8 +45,7 @@ auditoria de decisões; testes ampliados para 30.
 
 ## 0.5.0 — motorista longe (locomoção)
 
-- Fluxo “motorista longe”: acima de 3 km do embarque, locomoção de
-  R$ 2,50/km (mínimo R$ 10,00), integral ao motorista, validada por ele
+- Fluxo “motorista longe”: locomoção calculada pela distância até o embarque, integral ao motorista, validada por ele
   no aceite e confirmada expressamente pelo passageiro em botão próprio.
 - Recusa/desistência reabre a corrida sem custo e exclui esse motorista
   dela; ganhos e pagamento incluem a locomoção confirmada.

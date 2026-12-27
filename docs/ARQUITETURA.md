@@ -34,16 +34,15 @@ Motorista (celular) --/    (contas, veículos,     (corridas, ganhos,
 
 ## Princípios
 
-- Preço fechado antes da corrida, calculado no servidor: base R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00.
+- Preço fechado antes da corrida, calculado no servidor a partir da distância, com composição Corrida/Taxas/Seguro/Total.
 - Uma corrida, um motorista: o aceite tira o pedido da lista dos outros no mesmo instante.
 - Privacidade por desenho: cada usuário vê só as próprias corridas; contato entre cliente e motorista só depois do aceite.
 - Segurança visível: código de 4 dígitos ao embarcar, compartilhar corrida e emergência a um toque.
 - Honestidade de estado: o que é evolução planejada (documentos, seguro, lojas de aplicativo) é declarado como pendência, não como resultado.
 
-## Atualização 0.4.0 — preço 80/30/5, Piloto Fechado e fiscalização
+## Atualização 0.4.0 — preço com composição, Piloto Fechado e fiscalização
 
-Preço com composição gravada por corrida (motorista 80% do valor da corrida, integral, Taxas
-30% mostradas só como “Taxas” ao passageiro, Seguro 5% separado; total é a
+Preço com composição gravada por corrida (motorista com a maior parte do valor da corrida, integral; Taxas mostradas só como “Taxas” ao passageiro e Seguro separado; total é a
 soma dos componentes). Aba **Piloto Fechado (preferencial)** com interesse
 sem login e consentimento LGPD. **Mapeamento e Fiscalização** em evidência
 no aplicativo e em `MAPEAMENTO-E-FISCALIZACAO.md`, com pendências
@@ -52,10 +51,9 @@ declaradas (alíquota municipal a conferir; seguro a contratar). 41 testes.
 
 ## Atualização 0.5.0 — motorista longe (locomoção)
 
-Acima de 3 km até o embarque, locomoção de R$ 2,50/km (mínimo R$ 10,00),
+Quando o motorista está longe do embarque, a locomoção é calculada no servidor a partir da distância,
 integral para o motorista, calculada no servidor. O motorista valida o
 valor ao aceitar; a corrida fica aguardando e só fecha com a confirmação
 expressa do passageiro em botão próprio. Recusa reabre a corrida sem
-custo e exclui esse motorista dela. Exemplo: 6 km = R$ 15,00; total de
-12 km = R$ 66,75; motorista recebe R$ 51,00. Ganhos separam corrida e
+custo e exclui esse motorista dela. Ganhos separam corrida e
 locomoção. 41 testes.

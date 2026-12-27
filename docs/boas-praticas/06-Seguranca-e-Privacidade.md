@@ -43,7 +43,7 @@ registrados por versão.
   sobre o piloto, anti-spam, sem duplicar inscrição e lista visível só
   para o admin autenticado.
 - Transparência em evidência (`#/fiscalizacao`): composição do preço,
-  abertura interna da Taxa, estado do seguro sem apólice inventada e
+  abertura interna das Taxas restrita à administração, estado do seguro sem apólice inventada e
   alíquota municipal declarada como a conferir na norma vigente.
 
 ## Segurança 0.5.0 — motorista longe (locomoção)

@@ -35,7 +35,7 @@ A pessoa sai de carro, bebe e precisa voltar. Dirigir alcoolizada coloca a vida 
 
 ## Regras de negócio
 
-- **Preço:** base R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00, calculado no servidor.
+- **Preço:** calculado no servidor a partir da distância, com composição Corrida/Taxas/Seguro/Total.
 - **Aceite único:** o primeiro motorista que aceita fica com a corrida.
 - **Etapas:** solicitada, aceita, chegou ao local, dirigindo o carro do cliente, concluída, paga; cancelada quando aplicável.
 - **Cancelamento:** cliente cancela antes de a corrida andar; desistência do motorista antes do embarque devolve o pedido à lista.
@@ -55,9 +55,9 @@ aceita corridas, com bloqueio no servidor.
 ## Requisitos 0.4.0 — preço, piloto e fiscalização
 
 - Composição do preço calculada no servidor e gravada por corrida:
-  referência, motorista (80% integral), Taxa (30%), Seguro (5%) e total
+  referência, parte integral do motorista, Taxas, Seguro e total
   como soma exata dos componentes em centavos. Passageiro vê Corrida,
-  Taxa, Seguro e Total; motorista vê o seu valor integral.
+  Taxas, Seguro e Total; motorista vê o seu valor integral.
 - Piloto Fechado preferencial: interesse sem login (nome, e-mail,
   telefone, tipo motorista/cliente, bairro/cidade, mensagem), consentimento
   LGPD obrigatório, anti-spam e lista restrita ao admin.
@@ -66,11 +66,10 @@ aceita corridas, com bloqueio no servidor.
 
 ## Requisitos 0.5.0 — motorista longe (locomoção)
 
-- Distância motorista→embarque calculada no servidor; acima de 3 km,
-  locomoção de R$ 2,50/km (mínimo R$ 10,00), integral ao motorista.
+- Distância motorista→embarque calculada no servidor; quando o motorista está longe, locomoção calculada a partir dessa distância, integral ao motorista.
 - Aceite longe exige validação expressa do motorista (distância e valor
   exibidos antes) e confirmação expressa do passageiro em botão próprio,
-  com Corrida/Taxas/Seguro/Locomoção/Total e sem porcentagens.
+  com Corrida/Taxas/Seguro/Locomoção/Total.
 - Sem confirmação, nenhum valor de locomoção entra no total; recusa ou
   desistência reabre a corrida e exclui esse motorista dela.
 - Registro auditável: distância, valor, quem validou, quando, e

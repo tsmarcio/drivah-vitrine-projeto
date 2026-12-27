@@ -59,5 +59,5 @@ manual declarada enquanto não houver provedor contratado.
   a origem) e valor; aceite atômico preservado. API nova:
   `POST /api/rides/:id/locomotion-response` (passageiro confirma/recusa).
 - A locomoção só soma em `preco_centavos`/`total_centavos` após a
-  confirmação; ganhos somam 80% da corrida + locomoção confirmada,
+  confirmação; ganhos somam a parte integral do motorista na corrida + locomoção confirmada,
   separados na resposta e na tela.

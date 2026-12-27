@@ -35,13 +35,12 @@ Próximos passos declarados: piloto fechado com motoristas de confiança, verifi
 - [Verificação do motorista](../VERIFICACAO-MOTORISTA.md)
 - [Jurídico e LGPD](../JURIDICO-E-LGPD.md)
 
-## Atualização 0.4.0 — preço 80/30/5, Piloto Fechado e fiscalização
+## Atualização 0.4.0 — preço com composição, Piloto Fechado e fiscalização
 
-- **Preço novo:** referência R$ 15,00 + R$ 2,50/km (mínimo R$ 35,00);
-  motorista **80% integral**, **Taxa 30%** e **Seguro 5%** sobre a
-  referência. Exemplo 12 km: R$ 36,00 + R$ 13,50 + R$ 2,25 =
-  **R$ 51,75** de total. A abertura interna da Taxa (20% aplicativo +
-  10% Prefeitura do RJ) fica em docs/admin/fiscalização; ao passageiro
+- **Preço com composição:** calculado no servidor a partir da distância;
+  motorista com a maior parte, integral, Taxas e Seguro por cima do
+  passageiro. A abertura interna das Taxas fica restrita à
+  administração/fiscalização; ao passageiro
   aparece somente “Taxas”, e o Seguro aparece separado.
 - **Aba Piloto Fechado (preferencial)** em `#/piloto`, sem login, com
   formulário de interesse e consentimento LGPD; lista só para o admin.
@@ -54,12 +53,10 @@ Próximos passos declarados: piloto fechado com motoristas de confiança, verifi
 
 ## Atualização 0.5.0 — motorista longe (locomoção)
 
-- Acima de 3 km até o embarque: locomoção de R$ 2,50/km, mínimo
-  R$ 10,00, integral para o motorista, além dos 80% da corrida.
+- Motorista longe do embarque: locomoção calculada no servidor a partir da distância, integral para o motorista, além da parte dele na corrida.
 - O motorista valida distância e valor ao aceitar; a corrida fica
   `aguardando_locomocao` e só fecha com a confirmação expressa do
   passageiro (“Motorista longe. Deseja ele assim mesmo?”).
 - Recusa do passageiro ou desistência do motorista reabre a corrida sem
   custo; esse motorista não recebe a mesma corrida de novo.
-- Exemplo: 6 km = R$ 15,00; total de 12 km = R$ 66,75; motorista recebe
-  R$ 51,00. **41 testes automatizados** verdes.
+- **41 testes automatizados** verdes.

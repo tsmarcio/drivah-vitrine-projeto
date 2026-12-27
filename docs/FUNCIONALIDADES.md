@@ -35,7 +35,7 @@
 
 ## Regras que protegem os dois lados
 
-- **Preço no servidor:** referência R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00; motorista 80% + Taxa 30% + Seguro 5% (12 km: total R$ 51,75).
+- **Preço no servidor:** calculado a partir da distância, com composição Corrida/Taxas/Seguro/Total; o motorista recebe a maior parte, integral, sem desconto das Taxas e do Seguro.
 - **Aceite único:** dois motoristas não conseguem pegar a mesma corrida.
 - **Cancelamento por etapa:** o cliente cancela antes de a corrida começar a andar; se o motorista desistir antes, o pedido volta para a lista.
 - **Contato protegido:** telefone só é mostrado entre cliente e motorista depois do aceite.
@@ -45,10 +45,9 @@
 
 Sistema real no ar, testado em produção. Próximo passo: piloto fechado com motoristas de confiança. Evoluções planejadas: verificação de documentos, seguro da operação, repasse organizado aos motoristas, aplicativo nas lojas e termos completos.
 
-## Atualização 0.4.0 — preço 80/30/5, Piloto Fechado e fiscalização
+## Atualização 0.4.0 — preço com composição, Piloto Fechado e fiscalização
 
-Preço com composição gravada por corrida (motorista 80% do valor da corrida, integral, Taxas
-30% mostradas só como “Taxas” ao passageiro, Seguro 5% separado; total é a
+Preço com composição gravada por corrida (motorista com a maior parte do valor da corrida, integral; Taxas mostradas só como “Taxas” ao passageiro e Seguro separado; total é a
 soma dos componentes). Aba **Piloto Fechado (preferencial)** com interesse
 sem login e consentimento LGPD. **Mapeamento e Fiscalização** em evidência
 no aplicativo e em `MAPEAMENTO-E-FISCALIZACAO.md`, com pendências
@@ -57,10 +56,9 @@ declaradas (alíquota municipal a conferir; seguro a contratar). 41 testes.
 
 ## Atualização 0.5.0 — motorista longe (locomoção)
 
-Acima de 3 km até o embarque, locomoção de R$ 2,50/km (mínimo R$ 10,00),
+Quando o motorista está longe do embarque, a locomoção é calculada no servidor a partir da distância,
 integral para o motorista, calculada no servidor. O motorista valida o
 valor ao aceitar; a corrida fica aguardando e só fecha com a confirmação
 expressa do passageiro em botão próprio. Recusa reabre a corrida sem
-custo e exclui esse motorista dela. Exemplo: 6 km = R$ 15,00; total de
-12 km = R$ 66,75; motorista recebe R$ 51,00. Ganhos separam corrida e
+custo e exclui esse motorista dela. Ganhos separam corrida e
 locomoção. 41 testes.

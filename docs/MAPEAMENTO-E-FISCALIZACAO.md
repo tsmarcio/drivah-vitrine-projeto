@@ -26,7 +26,7 @@ carro.”
 | `#/motorista` | Painel com online/offline (só após verificação aprovada) |
 | `#/motorista/verificacao` | CNH + leitura facial |
 | `#/motorista/disponiveis` | Corridas aguardando aceite, com o valor que o motorista recebe |
-| `#/motorista/corridas`, `#/motorista/ganhos`, `#/motorista/conta` | Histórico, ganhos (80% da corrida, integral, + locomoção confirmada) e dados da conta |
+| `#/motorista/corridas`, `#/motorista/ganhos`, `#/motorista/conta` | Histórico, ganhos (maior parte da corrida, integral, + locomoção confirmada) e dados da conta |
 | `#/corrida` | Acompanhamento com mapa, etapas, código de segurança, ligar/compartilhar/emergência |
 | `#/pagamento` | Total e composição, Mercado Pago ou direto confirmado pelo motorista, avaliação |
 | `#/suporte` | Chamados de suporte |
@@ -42,7 +42,7 @@ regra de preço, aba do piloto (salva só no aparelho) e fiscalização.
 Cliente solicita (endereços, distância, veículo) → preço calculado **no
 servidor** → motoristas verificados e online veem o pedido → aceite
 atômico (só um motorista ganha) → se o motorista estiver longe (mais de
-3 km do embarque), ele valida a locomoção e o passageiro confirma
+do embarque), ele valida a locomoção e o passageiro confirma
 expressamente em botão próprio, ou a corrida reabre sem custo → a caminho
 → chegou → código de
 segurança conferido no embarque → dirigindo o carro do cliente → destino
@@ -52,39 +52,31 @@ Telefone só aparece entre os participantes após o aceite.
 
 ## 3. Preço e modelo de negócio
 
-Valor-base de referência: **R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00**.
+O valor de referência é calculado no servidor a partir da distância da rota. Valores internos não são expostos nesta vitrine; a abertura completa fica restrita à administração e à fiscalização.
 Percentuais definidos pelo dono em 27/12/2026, todos sobre a referência:
 
-- **Motorista: 80% do valor da corrida, integral** (Taxas e Seguro por cima do passageiro, sem sair do bolso do motorista).
-- **Taxas: 30%**, mostrada ao passageiro somente como “Taxas”.
-- **Seguro: 5%**, mostrado separado ao passageiro.
-- **Total do passageiro = motorista + Taxas + Seguro** (115% da referência), mais a locomoção quando o motorista está longe e o passageiro confirma.
+- **Motorista: maior parte do valor da corrida, integral** (Taxas e Seguro por cima do passageiro, sem sair do bolso do motorista).
+- **Taxas:** mostradas ao passageiro somente como “Taxas”, sem abertura pública.
+- **Seguro:** mostrado separado ao passageiro.
+- **Total do passageiro = Corrida + Taxas + Seguro**, mais a locomoção quando o motorista está longe e o passageiro confirma.
 
-**Exemplo — 12 km:** referência R$ 45,00 → Corrida (motorista) R$ 36,00 +
-Taxas R$ 13,50 + Seguro R$ 2,25 = **Total R$ 51,75**.
-**Motorista longe — locomoção:** se o motorista estiver a mais de 3 km do
-ponto de embarque, a locomoção é de **R$ 2,50/km até o passageiro, mínimo
-de R$ 10,00**, calculada no servidor. O motorista vê a distância e o
+**Motorista longe — locomoção:** se o motorista estiver longe do ponto de embarque, a locomoção é calculada no servidor a partir da distância até o passageiro. O motorista vê a distância e o
 valor e **valida ao aceitar**; a corrida só fecha depois que o passageiro
 confirma em botão próprio (“🚗 Motorista longe. Deseja ele assim mesmo?”),
-vendo Corrida/Taxas/Seguro/Locomoção/Total, sem porcentagens. A locomoção
-é **integral para o motorista**, além dos 80% da corrida. Exemplo:
-motorista a 6 km → locomoção de R$ 15,00; corrida de 12 km passa de
-R$ 51,75 para **R$ 66,75** e o motorista recebe R$ 36,00 + R$ 15,00 =
-**R$ 51,00**. Se o passageiro recusar, a corrida reabre para outros
+vendo Corrida/Taxas/Seguro/Locomoção/Total. A locomoção é **integral para o motorista**, além da parte dele na corrida. Se o passageiro recusar, a corrida reabre para outros
 motoristas, esse motorista não recebe a mesma corrida de novo e nada é
 cobrado. Distância, valor, validação e confirmação/recusa ficam
 registrados para auditoria/fiscalização.
 
 
-Abertura interna da Taxa, gravada por corrida para administração e
-fiscalização: **20% do aplicativo + 10% referentes à Prefeitura do Rio de
-Janeiro**, conforme percentual definido pelo dono. **A alíquota municipal
-deve ser conferida na norma vigente da Prefeitura do RJ antes da operação
-comercial** — este documento não afirma que 10% seja a alíquota oficial
-verificada, nem substitui licença/autorização municipal.
+A abertura interna das Taxas é gravada por corrida somente para
+administração e fiscalização, incluindo a parcela do aplicativo e a
+parcela municipal aplicável, sem exposição de valores
+nesta vitrine. **As alíquotas devem ser conferidas nas normas vigentes
+antes da operação comercial** — este documento conceitual não afirma
+alíquota oficial verificada, nem substitui licença/autorização municipal.
 
-**Seguro:** os 5% são componente do preço mostrado ao passageiro. Na data
+**Seguro:** é componente do preço mostrado ao passageiro. Na data
 desta versão, **ainda não há apólice de seguro da operação contratada**; a
 contratação é etapa declarada do piloto/operação, como também consta nos
 Termos. Nenhuma cobertura é prometida além do que uma apólice futura vier
@@ -97,7 +89,7 @@ fica gravada no banco (`valor_base_centavos`, `valor_motorista_centavos`,
 `taxa_centavos`, `taxa_aplicativo_centavos`, `taxa_prefeitura_centavos`,
 `seguro_centavos`, `total_centavos`, e na locomoção `locomocao_distancia_km`, `locomocao_centavos`, `locomocao_status`, validação e confirmação/recusa). Corridas antigas, sem composição,
 são tratadas como legado, sem alterar valores já cobrados. O Mercado Pago
-cobra o **total** (com locomoção quando confirmada); os ganhos do motorista somam os **80% da corrida + locomoção integral**, separados no painel.
+cobra o **total** (com locomoção quando confirmada); os ganhos do motorista somam a **parte integral dele na corrida + locomoção integral**, separados no painel.
 
 ## 4. Piloto Fechado (preferencial)
 
@@ -169,6 +161,6 @@ Pendências honestas: piloto fechado com motoristas de confiança e primeira
 corrida paga de verdade; seguro da operação a contratar; conferência da
 alíquota municipal vigente e das autorizações aplicáveis; dados jurídicos
 complementares no futuro; provedor de identidade oficial opcional;
-repasse ao motorista hoje operacional/manual a partir dos 80% da corrida e da locomoção confirmada registrados;
+repasse ao motorista hoje operacional/manual a partir da parte integral dele na corrida e da locomoção confirmada registrados;
 recuperação de senha por e-mail; APK/lojas. Nada aqui inventa licença,
 autorização, apólice ou confirmação oficial que ainda não exista.
