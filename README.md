@@ -1,2 +1,116 @@
-# drivah-vitrine-projeto
-DRIVAH - Motorista Particular sob demanda | 🛠️ Cloudflare Workers · D1 · Leaflet/OpenStreetMap · Mercado Pago · Capacitor
+# DRIVAH — Vitrine do Projeto: Motorista Particular sob Demanda
+
+> **Vitrine pública de apresentação. O código original é privado e não está neste repositório.**
+
+**DRIVAH - Motorista Particular** — *“Seu motorista particular sob demanda. Nós dirigimos o seu carro.”*
+
+Aplicativo no estilo Uber para **motorista independente**: a pessoa que bebeu solicita um motorista, que vai até ela e dirige **o carro dela** até em casa, com segurança. O cliente e o carro chegam juntos — sem dirigir alcoolizado, sem deixar o carro na rua e sem voltar no dia seguinte para buscar.
+
+**Sistema no ar:** https://drivah.mtsappjus.workers.dev · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
+
+## 🛠️ Ferramentas
+
+Cloudflare Workers · Cloudflare D1 · Leaflet/OpenStreetMap · OSRM (rotas) · Nominatim (busca de endereço) · Mercado Pago Checkout Pro · PWA · Capacitor (caminho para APK) · Git/GitHub · testes automatizados com Node
+
+## 💻 Linguagens usadas
+
+JavaScript · HTML · CSS · SQL
+
+## Telas principais
+
+| Tela inicial | Solicitar motorista | Corrida em andamento |
+|---|---|---|
+| ![Tela inicial do DRIVAH](imagens/01-tela-inicial.png) | ![Solicitar motorista com busca de endereço](imagens/02-solicitar-motorista.png) | ![Corrida em andamento com mapa e código de segurança](imagens/05-corrida-em-andamento.png) |
+
+| Painel do cliente | Painel do motorista | Pagamento |
+|---|---|---|
+| ![Painel do cliente](imagens/03-painel-cliente.png) | ![Painel do motorista online](imagens/04-painel-motorista.png) | ![Pagamento Pix, cartão ou dinheiro](imagens/06-pagamento.png) |
+
+*Telas de demonstração, com dados fictícios de exemplo.*
+
+## O problema
+
+Quem sai de carro, bebe e precisa voltar para casa tem três saídas ruins: dirigir alcoolizado (risco de acidente, multa e perda da CNH), deixar o carro no local e voltar depois para buscar, ou pagar um carro de aplicativo e ainda resolver o próprio carro no dia seguinte. Falta a opção simples: **alguém sóbrio e habilitado dirige o meu carro, comigo dentro, até a minha casa.**
+
+Do outro lado, motoristas independentes têm habilidade e tempo, mas não têm uma vitrine nem um fluxo organizado para receber esse tipo de corrida com preço claro e pagamento garantido.
+
+## A solução
+
+Uma plataforma que conecta os dois lados em tempo real:
+
+1. **O cliente pede:** informa onde está, para onde vai e qual é o carro. O mapa calcula a rota, a distância e o preço antes de confirmar.
+2. **O motorista aceita:** motoristas online perto do cliente veem o pedido; o primeiro que aceita fica com a corrida — dois motoristas nunca pegam a mesma.
+3. **A corrida acontece:** o motorista vai até o cliente, confere o código de segurança, dirige o carro do cliente e acompanha as etapas no aplicativo.
+4. **O pagamento fecha:** Pix ou cartão pelo Mercado Pago, com confirmação automática — ou Pix/dinheiro direto, confirmado pelo motorista. O ganho entra no painel dele.
+
+## Funcionalidades
+
+### Para o cliente
+
+- Cadastro e login, com os **veículos próprios** cadastrados (modelo, placa e cor).
+- Solicitação com **busca de endereço, mapa real, rota, distância e preço automáticos** — base de R$ 15,00 + R$ 2,50/km, mínimo de R$ 35,00 (12 km = R$ 45,00). Corrida para agora ou agendada.
+- **Código de segurança** de 4 dígitos para conferir o motorista ao embarcar.
+- Acompanhamento da corrida por etapas, **compartilhar corrida**, botão de emergência e contato com o motorista.
+- Histórico de corridas, avaliação do motorista e suporte dentro do aplicativo.
+
+### Para o motorista independente
+
+- Cadastro com dados da **CNH**, interruptor **online/offline** com localização.
+- **Corridas disponíveis** ordenadas da mais perto para a mais longe, com valor, distância e carro do cliente antes de aceitar.
+- **Aceite único:** a corrida sai da lista dos outros no instante em que é aceita.
+- Etapas guiadas: a caminho, chegou ao local, dirigindo o carro do cliente, chegou ao destino.
+- **Ganhos** de hoje, da semana e do mês, histórico e suporte.
+
+### Pagamento
+
+- **Pix e cartão** pelo Mercado Pago Checkout Pro, com confirmação automática do pagamento aprovado.
+- Alternativa **Pix/dinheiro direto** com o motorista, que confirma o recebimento no aplicativo.
+
+São **9 telas** em preto e amarelo, pensadas para celular: Inicial, Login, Cadastro, Solicitar Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e Suporte.
+
+## Modelo de negócio
+
+- **Preço por corrida**, calculado pela distância e mostrado antes de confirmar — sem surpresa para o cliente e sem negociação para o motorista.
+- A plataforma **conecta motorista independente e cliente** e é remunerada por corrida realizada.
+- O motorista não precisa de carro próprio para trabalhar: ele dirige o carro do cliente.
+- Público natural: bares, restaurantes, festas, formaturas, shows, eventos e empresas que querem que clientes e funcionários voltem para casa em segurança com o próprio carro.
+
+## Tecnologias
+
+Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **20 testes automatizados** cobrindo preço, contas, corridas, aceite único, pagamento e suporte.
+
+## Arquitetura
+
+```text
+Cliente (celular) ----\
+                       >-- Aplicação DRIVAH --> Banco online
+Motorista (celular) --/    (contas, veículos,     (corridas, ganhos,
+                            corridas, suporte)    suporte, pagamentos)
+                                |
+                                +--> Mapa, rota e distância
+                                |
+                                +--> Pagamento Pix/cartão
+                                     + confirmação automática
+```
+
+O preço é calculado no servidor, nunca na tela. Cada usuário enxerga apenas as próprias corridas, e o telefone de um lado só aparece para o outro depois que a corrida é aceita.
+
+## Estado atual
+
+- **Sistema real no ar**, com banco online, mapa real e pagamento ativado — fluxo completo testado em produção em 27/12/2026: cliente pede, motorista aceita, corrida conclui, pagamento é gerado e o ganho entra no painel.
+- **Próximo passo: piloto fechado** com motoristas de confiança e clientes conhecidos.
+- Evoluções planejadas, declaradas com honestidade: verificação de documentos dos motoristas, seguro da operação, repasse organizado, aplicativo nas lojas (APK) e termos de uso completos.
+
+## O que eu fiz
+
+**Márcio Teles** — Analista de Sistemas Sênior, 17+ anos de TI. Criei o conceito, defini as regras de preço e do fluxo, construí o sistema completo (telas, banco, mapa, pagamento e suporte), testei em produção e preparei a documentação. Esta vitrine apresenta a ideia e o produto; o código e a operação seguem privados.
+
+## Documentação
+
+- [Arquitetura](docs/ARQUITETURA.md)
+- [Funcionalidades](docs/FUNCIONALIDADES.md)
+- [Boas práticas — 9 documentos](docs/boas-praticas/00-README.md)
+
+## Autor
+
+**Márcio Teles** · [Portfólio](https://tsmarcio.github.io/powerbi-portfolio/)

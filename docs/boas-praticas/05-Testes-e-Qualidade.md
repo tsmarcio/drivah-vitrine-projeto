@@ -1,0 +1,30 @@
+# 05 — Testes e Qualidade
+
+## Testes automatizados
+
+**20 testes** rodam a cada alteração, cobrindo:
+
+- **Preço:** 12 km = R$ 45,00, corrida curta respeita o mínimo de R$ 35,00, arredondamento e distância inválida.
+- **Contas:** cadastro de cliente e motorista, login, e-mail repetido e senha errada recusados.
+- **Veículos:** cadastro e placa validada.
+- **Corrida:** preço fechado no servidor mesmo se a tela tentar mandar outro valor.
+- **Disponibilidade:** motorista offline não vê pedidos; online vê, ordenados por proximidade.
+- **Aceite único:** o segundo motorista que tenta aceitar a mesma corrida é recusado.
+- **Privacidade:** um cliente não enxerga a corrida de outro.
+- **Etapas:** só o motorista dono avança; cancelamento respeita a etapa.
+- **Pagamento:** confirmação automática só marca pago com pagamento aprovado e valor conferido; pagamento direto depende da confirmação do motorista.
+- **Ganhos e avaliação:** entram apenas corridas concluídas e pagas.
+- **Suporte:** abertura, resposta e status do chamado.
+- **Banco vazio:** o sistema cria suas tabelas sozinho na primeira execução.
+
+## Conferência visual
+
+As 9 telas são conferidas em largura de celular e de computador, olhando os prints: sem corte, sem sobreposição e sem rolagem lateral, botões amarelos padronizados e popups que só fecham no botão de fechar.
+
+## Teste em produção
+
+O fluxo completo foi exercitado no sistema no ar: cadastro real, veículo, motorista online, pedido, aceite, etapas, conclusão, geração de pagamento no provedor e ganho no painel do motorista.
+
+## O que ainda será validado no piloto
+
+Primeira corrida paga de verdade confirmando a liberação automática de ponta a ponta, comportamento do mapa em aparelhos variados e a operação com motoristas reais em horários de pico.
