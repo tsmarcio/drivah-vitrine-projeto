@@ -77,7 +77,7 @@ Quem entra no carro do cliente precisa ser quem diz ser. Por isso o DRIVAH amarr
 
 - **CNH confirmada:** número, categoria e validade conferidos, com foto da CNH. CNH vencida bloqueia ficar online e aceitar corridas; vencimento próximo gera alerta.
 - **Leitura facial:** selfie guiada pela câmera do celular ou **webcam do notebook**, com enquadramento do rosto e prova de vida (olhar para a câmera e virar levemente o rosto), comparada com a foto da CNH na conferência.
-- **Bloqueio no servidor:** motorista pendente, em análise ou reprovado não fica online, não vê e não aceita corridas. Aprovação e reprovação (com motivo) ficam registradas em auditoria.
+- **Bloqueio no servidor:** motorista pendente, em análise ou reprovado não fica online, não vê e não aceita corridas. A conferência é feita em área administrativa restrita à conta do dono (com chave alternativa), e aprovação/reprovação (com motivo) ficam registradas em auditoria.
 - **LGPD de verdade:** Termos de Uso, Política de Privacidade e Termo de Consentimento Biométrico publicados no sistema, sem login; aceite obrigatório no cadastro e registrado com versão e data; consentimento específico para a foto do rosto (dado sensível, art. 11 da LGPD), revogável com apagamento das fotos.
 - **Fotos privadas:** CNH e rosto sem endereço público, acesso só do motorista e da equipe autorizada, com registro de acesso. Telefone e localização entre cliente e motorista só depois do aceite da corrida.
 - **Honestidade:** hoje a conferência é manual pela equipe; consulta oficial automática da CNH e match facial certificado dependem de provedor especializado contratado — a estrutura já está preparada para ligar. Seguro da operação é tratado nos Termos sem inventar cobertura.
@@ -93,7 +93,7 @@ Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Juríd
 
 ## Tecnologias
 
-Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **30 testes automatizados** cobrindo preço, contas, corridas, aceite único, pagamento, suporte, verificação do motorista e LGPD.
+Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **31 testes automatizados** cobrindo preço, contas, corridas, aceite único, pagamento, suporte, verificação do motorista e LGPD.
 
 ## Arquitetura
 

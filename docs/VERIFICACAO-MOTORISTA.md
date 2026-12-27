@@ -18,8 +18,11 @@
 5. Autoriza, em caixa separada e destacada, o uso da foto do rosto
    **somente para verificar a identidade** — consentimento específico
    para dado biométrico, conforme o art. 11 da LGPD.
-6. A equipe DRIVAH confere CNH × rosto e **aprova ou reprova com
-   motivo**, com registro de quem decidiu e quando (auditoria).
+6. A equipe DRIVAH confere CNH × rosto em área administrativa restrita
+   à conta do dono (acesso direto logado, sem chave para guardar; chave
+   alternativa existe para contingência) e **aprova ou reprova com
+   motivo**, com registro de quem decidiu e quando (auditoria). Conta
+   logada fora da lista de administradores recebe acesso negado.
 7. Aprovado, o motorista pode ficar online e aceitar corridas. CNH
    vencendo gera alerta; vencida bloqueia de novo. Alterar dados da CNH
    exige nova verificação.
