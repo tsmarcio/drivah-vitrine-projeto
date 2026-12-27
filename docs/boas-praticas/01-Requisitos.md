@@ -45,3 +45,9 @@ A pessoa sai de carro, bebe e precisa voltar. Dirigir alcoolizada coloca a vida 
 ## Fora do escopo atual (evolução planejada)
 
 Verificação documental completa dos motoristas, seguro da operação, repasse automático, notificações push, recuperação de senha por e-mail, painel administrativo completo, termos jurídicos finais e publicação nas lojas de aplicativo.
+
+## Atualização — verificação do motorista
+
+Só motorista com CNH válida e verificação aprovada (foto da CNH + leitura
+facial guiada, com consentimento biométrico específico) fica online e
+aceita corridas, com bloqueio no servidor.

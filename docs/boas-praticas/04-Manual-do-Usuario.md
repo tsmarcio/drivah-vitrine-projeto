@@ -29,3 +29,9 @@ Nos dois painéis, a área **Suporte** abre chamado com assunto e mensagem, most
 - Nunca entregue a chave sem conferir o código de segurança.
 - Use o botão de emergência em qualquer situação de risco.
 - Cliente: se bebeu, não dirija — esse é o motivo de o DRIVAH existir.
+
+## Atualização — motorista: verificação
+
+Após o cadastro, envie a foto da CNH e faça a leitura facial pela câmera
+(celular ou webcam). Aguarde a aprovação para ficar online; se reprovar,
+o motivo aparece na tela para corrigir e reenviar.

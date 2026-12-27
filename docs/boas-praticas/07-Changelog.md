@@ -23,3 +23,9 @@ O conceito nasceu como “motorista particular sob demanda”: em vez de o clien
 ## Próximas versões planejadas
 
 Piloto fechado, verificação de documentos dos motoristas, seguro da operação, repasse organizado, notificações, recuperação de senha, termos completos e aplicativo nas lojas.
+
+## Atualização — verificação, LGPD e jurídico
+
+Verificação do motorista com CNH + leitura facial e bloqueio no
+servidor; documentos jurídicos publicados e aceites registrados;
+auditoria de decisões; testes ampliados para 30.

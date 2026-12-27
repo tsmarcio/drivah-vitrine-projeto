@@ -55,7 +55,10 @@ Uma plataforma que conecta os dois lados em tempo real:
 
 ### Para o motorista independente
 
-- Cadastro com dados da **CNH**, interruptor **online/offline** com localização.
+- Cadastro com dados da **CNH** e **verificação obrigatória**: foto da CNH +
+  **leitura facial pela câmera** (celular ou webcam), com aprovação da equipe.
+  Só motorista verificado e com CNH válida fica online e aceita corridas.
+- Interruptor **online/offline** com localização.
 - **Corridas disponíveis** ordenadas da mais perto para a mais longe, com valor, distância e carro do cliente antes de aceitar.
 - **Aceite único:** a corrida sai da lista dos outros no instante em que é aceita.
 - Etapas guiadas: a caminho, chegou ao local, dirigindo o carro do cliente, chegou ao destino.
@@ -66,7 +69,20 @@ Uma plataforma que conecta os dois lados em tempo real:
 - **Pix e cartão** pelo Mercado Pago Checkout Pro, com confirmação automática do pagamento aprovado.
 - Alternativa **Pix/dinheiro direto** com o motorista, que confirma o recebimento no aplicativo.
 
-São **9 telas** em preto e amarelo, pensadas para celular: Inicial, Login, Cadastro, Solicitar Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e Suporte.
+São **9 telas** em preto e amarelo, pensadas para celular: Inicial, Login, Cadastro, Solicitar Motorista, Painel do Cliente, Painel do Motorista, Corrida em Andamento, Pagamento e Suporte — mais as telas de **verificação do motorista**, **Termos de Uso**, **Privacidade (LGPD)** e **consentimento biométrico**.
+
+## Segurança, LGPD e verificação do motorista
+
+Quem entra no carro do cliente precisa ser quem diz ser. Por isso o DRIVAH amarra a operação na segurança e na lei:
+
+- **CNH confirmada:** número, categoria e validade conferidos, com foto da CNH. CNH vencida bloqueia ficar online e aceitar corridas; vencimento próximo gera alerta.
+- **Leitura facial:** selfie guiada pela câmera do celular ou **webcam do notebook**, com enquadramento do rosto e prova de vida (olhar para a câmera e virar levemente o rosto), comparada com a foto da CNH na conferência.
+- **Bloqueio no servidor:** motorista pendente, em análise ou reprovado não fica online, não vê e não aceita corridas. Aprovação e reprovação (com motivo) ficam registradas em auditoria.
+- **LGPD de verdade:** Termos de Uso, Política de Privacidade e Termo de Consentimento Biométrico publicados no sistema, sem login; aceite obrigatório no cadastro e registrado com versão e data; consentimento específico para a foto do rosto (dado sensível, art. 11 da LGPD), revogável com apagamento das fotos.
+- **Fotos privadas:** CNH e rosto sem endereço público, acesso só do motorista e da equipe autorizada, com registro de acesso. Telefone e localização entre cliente e motorista só depois do aceite da corrida.
+- **Honestidade:** hoje a conferência é manual pela equipe; consulta oficial automática da CNH e match facial certificado dependem de provedor especializado contratado — a estrutura já está preparada para ligar. Seguro da operação é tratado nos Termos sem inventar cobertura.
+
+Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Jurídico e LGPD](docs/JURIDICO-E-LGPD.md)
 
 ## Modelo de negócio
 
@@ -77,7 +93,7 @@ São **9 telas** em preto e amarelo, pensadas para celular: Inicial, Login, Cada
 
 ## Tecnologias
 
-Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **20 testes automatizados** cobrindo preço, contas, corridas, aceite único, pagamento e suporte.
+Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **30 testes automatizados** cobrindo preço, contas, corridas, aceite único, pagamento, suporte, verificação do motorista e LGPD.
 
 ## Arquitetura
 
@@ -99,7 +115,8 @@ O preço é calculado no servidor, nunca na tela. Cada usuário enxerga apenas a
 
 - **Sistema real no ar**, com banco online, mapa real e pagamento ativado — fluxo completo testado em produção em 27/12/2026: cliente pede, motorista aceita, corrida conclui, pagamento é gerado e o ganho entra no painel.
 - **Próximo passo: piloto fechado** com motoristas de confiança e clientes conhecidos.
-- Evoluções planejadas, declaradas com honestidade: verificação de documentos dos motoristas, seguro da operação, repasse organizado, aplicativo nas lojas (APK) e termos de uso completos.
+- **Verificação do motorista e amarração LGPD/jurídica implementadas:** CNH + leitura facial com aprovação e bloqueio no servidor, termos/privacidade/consentimento publicados e aceites registrados.
+- Evoluções planejadas, declaradas com honestidade: provedor oficial de identidade (confirmação automática), seguro da operação, repasse organizado e aplicativo nas lojas (APK).
 
 ## O que eu fiz
 
@@ -109,6 +126,8 @@ O preço é calculado no servidor, nunca na tela. Cada usuário enxerga apenas a
 
 - [Arquitetura](docs/ARQUITETURA.md)
 - [Funcionalidades](docs/FUNCIONALIDADES.md)
+- [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md)
+- [Jurídico e LGPD](docs/JURIDICO-E-LGPD.md)
 - [Boas práticas — 9 documentos](docs/boas-praticas/00-README.md)
 
 ## Autor

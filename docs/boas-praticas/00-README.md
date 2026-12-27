@@ -29,3 +29,8 @@ Próximos passos declarados: piloto fechado com motoristas de confiança, verifi
 
 - **🛠️ Ferramentas:** Cloudflare Workers, Cloudflare D1, Leaflet/OpenStreetMap, OSRM, Nominatim, Mercado Pago Checkout Pro, PWA, Capacitor, Git/GitHub, testes automatizados com Node.
 - **💻 Linguagens usadas:** JavaScript, HTML, CSS, SQL.
+
+## Atualização — verificação, LGPD e jurídico
+
+- [Verificação do motorista](../VERIFICACAO-MOTORISTA.md)
+- [Jurídico e LGPD](../JURIDICO-E-LGPD.md)

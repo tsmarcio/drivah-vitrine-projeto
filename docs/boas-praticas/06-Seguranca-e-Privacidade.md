@@ -28,3 +28,11 @@
 - Telas de demonstração usam apenas dados fictícios, identificados como exemplo.
 - Esta vitrine não contém código, credenciais nem dados de usuários.
 - Evolução planejada: termos de uso e política de privacidade completos, verificação documental dos motoristas e seguro da operação antes da abertura ao público.
+
+## Atualização — LGPD e biometria
+
+Foto do rosto é dado sensível: consentimento específico (art. 11 da
+LGPD), finalidade única de verificação, fotos privadas sem endereço
+público, acesso registrado e revogação com apagamento. Termos,
+privacidade e consentimento publicados no sistema, com aceites
+registrados por versão.

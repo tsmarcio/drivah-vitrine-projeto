@@ -28,3 +28,8 @@
 - Nenhuma senha ou chave dentro do código ou da documentação pública.
 - Publicação sempre a partir do repositório privado, nunca editando direto no ar.
 - Rollback possível voltando a uma versão anterior do histórico.
+
+## Atualização — operação da verificação
+
+A conferência de motoristas é feita pela equipe em área administrativa
+protegida; aprovações e reprovações ficam registradas com motivo.

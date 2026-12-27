@@ -28,3 +28,8 @@
 - Seguro da operação contratado e regra de responsabilidade escrita.
 - Termos de uso, política de privacidade e regra de cancelamento publicados.
 - Repasse aos motoristas com prazo e comprovante definidos.
+
+## Atualização — rotina de conferência
+
+A equipe confere cada motorista (CNH legível e válida, rosto igual ao da
+CNH), aprova ou reprova com motivo, e acompanha vencimentos de CNH.

@@ -28,3 +28,9 @@ O fluxo completo foi exercitado no sistema no ar: cadastro real, veículo, motor
 ## O que ainda será validado no piloto
 
 Primeira corrida paga de verdade confirmando a liberação automática de ponta a ponta, comportamento do mapa em aparelhos variados e a operação com motoristas reais em horários de pico.
+
+## Atualização — testes de verificação e LGPD
+
+A suíte automatizada (30 testes) cobre bloqueio de motorista não
+verificado, consentimento obrigatório, CNH vencida, privacidade dos
+documentos, aprovação/reprovação e revogação de consentimento.

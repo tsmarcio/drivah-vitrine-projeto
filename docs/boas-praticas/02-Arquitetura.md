@@ -30,3 +30,10 @@ Contas (cliente/motorista), veículos do cliente, corridas (origem, destino, dis
 
 - **🛠️ Ferramentas:** Cloudflare Workers, Cloudflare D1, Leaflet/OpenStreetMap, OSRM, Nominatim, Mercado Pago Checkout Pro, PWA, Capacitor, Git/GitHub, testes automatizados com Node.
 - **💻 Linguagens usadas:** JavaScript, HTML, CSS, SQL.
+
+## Atualização — verificação e jurídico
+
+Status de verificação do motorista, documentos privados com registro de
+acesso, aceites versionados e trilha de auditoria; camada de provedor de
+identidade preparada para confirmação oficial futura, com conferência
+manual declarada enquanto não houver provedor contratado.
