@@ -62,7 +62,7 @@ Uma plataforma que conecta os dois lados em tempo real:
 - **Corridas disponíveis** ordenadas da mais perto para a mais longe, com valor, distância e carro do cliente antes de aceitar.
 - **Aceite único:** a corrida sai da lista dos outros no instante em que é aceita.
 - Etapas guiadas: a caminho, chegou ao local, dirigindo o carro do cliente, chegou ao destino.
-- **Ganhos** de hoje, da semana e do mês, histórico e suporte — **80% integral** do valor-base de cada corrida, sem desconto.
+- **Ganhos** de hoje, da semana e do mês, histórico e suporte — **80% do valor da corrida, integral** — Taxas e Seguro são pagos pelo passageiro por cima e não saem do bolso do motorista.
 
 ### Pagamento
 
@@ -91,7 +91,7 @@ Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Juríd
 
 ## Modelo de negócio
 
-- **Preço por corrida** sobre a referência (R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00): **motorista 80% integral**, **Taxa 30%** e **Seguro 5%**, mostrados ao passageiro como Corrida + Taxa + Seguro = Total. Exemplo de 12 km: R$ 36,00 + R$ 13,50 + R$ 2,25 = **R$ 51,75**.
+- **Preço por corrida** sobre a referência (R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00): **motorista 80% do valor da corrida, integral** (Taxas e Seguro pagos pelo passageiro por cima, sem sair do bolso do motorista), **Taxas 30%** e **Seguro 5%**, mostrados ao passageiro como Corrida + Taxas + Seguro = Total. Exemplo de 12 km: R$ 36,00 + R$ 13,50 + R$ 2,25 = **R$ 51,75**.
 - A abertura interna da Taxa (20% aplicativo + 10% Prefeitura do RJ, percentual definido pelo dono) fica registrada para administração/fiscalização; a alíquota municipal deve ser conferida na norma vigente antes da operação comercial, e o seguro da operação ainda será contratado — tudo declarado na página de fiscalização.
 - A plataforma **conecta motorista independente e cliente** e é remunerada por corrida realizada.
 - O motorista não precisa de carro próprio para trabalhar: ele dirige o carro do cliente.
