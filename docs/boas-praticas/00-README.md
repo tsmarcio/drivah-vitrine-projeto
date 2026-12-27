@@ -42,7 +42,7 @@ Próximos passos declarados: piloto fechado com motoristas de confiança, verifi
   referência. Exemplo 12 km: R$ 36,00 + R$ 13,50 + R$ 2,25 =
   **R$ 51,75** de total. A abertura interna da Taxa (20% aplicativo +
   10% Prefeitura do RJ) fica em docs/admin/fiscalização; ao passageiro
-  aparece somente “Taxa”, e o Seguro aparece separado.
+  aparece somente “Taxas”, e o Seguro aparece separado.
 - **Aba Piloto Fechado (preferencial)** em `#/piloto`, sem login, com
   formulário de interesse e consentimento LGPD; lista só para o admin.
 - **Mapeamento e Fiscalização** em evidência em `#/fiscalizacao` e em

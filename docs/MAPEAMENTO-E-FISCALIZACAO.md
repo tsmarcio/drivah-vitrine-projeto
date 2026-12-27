@@ -53,7 +53,7 @@ Valor-base de referência: **R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00**.
 Percentuais definidos pelo dono em 27/12/2026, todos sobre a referência:
 
 - **Motorista: 80% integral**, sem desconto.
-- **Taxa: 30%**, mostrada ao passageiro somente como “Taxa”.
+- **Taxas: 30%**, mostrada ao passageiro somente como “Taxas”.
 - **Seguro: 5%**, mostrado separado ao passageiro.
 - **Total do passageiro = motorista + Taxa + Seguro** (115% da referência).
 
