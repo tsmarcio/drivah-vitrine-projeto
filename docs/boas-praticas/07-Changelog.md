@@ -29,3 +29,17 @@ Piloto fechado, verificação de documentos dos motoristas, seguro da operação
 Verificação do motorista com CNH + leitura facial e bloqueio no
 servidor; documentos jurídicos publicados e aceites registrados;
 auditoria de decisões; testes ampliados para 30.
+
+## 0.4.0 — 27/12/2026
+
+- **Preço 80/30/5:** motorista 80% integral, Taxa 30% (20% aplicativo +
+  10% Prefeitura do RJ na abertura interna) e Seguro 5% sobre a
+  referência (base R$ 15 + R$ 2,50/km, mínimo R$ 35). 12 km: total
+  R$ 51,75. Composição gravada por corrida; pagamento cobra o total;
+  ganhos somam os 80%.
+- **Aba Piloto Fechado (preferencial)** com formulário de interesse,
+  consentimento LGPD, anti-spam e lista no admin.
+- **Mapeamento e Fiscalização** em evidência: tela pública e documento
+  com mapa do site, infraestrutura web/PWA/APK, negócio, verificação,
+  LGPD e pendências declaradas.
+- **Testes:** 36 automatizados verdes; build do Worker gerando.

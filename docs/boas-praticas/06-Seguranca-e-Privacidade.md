@@ -36,3 +36,12 @@ LGPD), finalidade única de verificação, fotos privadas sem endereço
 público, acesso registrado e revogação com apagamento. Termos,
 privacidade e consentimento publicados no sistema, com aceites
 registrados por versão.
+
+## Segurança e LGPD 0.4.0 — piloto e transparência
+
+- Dados do Piloto Fechado só com consentimento específico para contato
+  sobre o piloto, anti-spam, sem duplicar inscrição e lista visível só
+  para o admin autenticado.
+- Transparência em evidência (`#/fiscalizacao`): composição do preço,
+  abertura interna da Taxa, estado do seguro sem apólice inventada e
+  alíquota municipal declarada como a conferir na norma vigente.

@@ -33,3 +33,15 @@
 
 A equipe confere cada motorista (CNH legível e válida, rosto igual ao da
 CNH), aprova ou reprova com motivo, e acompanha vencimentos de CNH.
+
+## Operação 0.4.0 — piloto, repasse e fiscalização
+
+- Acompanhar interessados do Piloto Fechado no admin e chamar primeiro a
+  lista preferencial, começando por motoristas de confiança verificados.
+- Repasse ao motorista: 80% integral registrado por corrida (ganhos no
+  painel); operação/repasse manual até automatizar. Taxa e Seguro ficam
+  registrados por corrida para fechamento e fiscalização.
+- Antes de operar comercialmente: conferir a alíquota municipal vigente
+  da Prefeitura do RJ e autorizações aplicáveis, contratar o seguro da
+  operação e completar os dados jurídicos no futuro, como declarado em
+  Mapeamento e Fiscalização.

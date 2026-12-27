@@ -48,7 +48,7 @@ Uma plataforma que conecta os dois lados em tempo real:
 ### Para o cliente
 
 - Cadastro e login, com os **veículos próprios** cadastrados (modelo, placa e cor).
-- Solicitação com **busca de endereço, mapa real, rota, distância e preço automáticos** — base de R$ 15,00 + R$ 2,50/km, mínimo de R$ 35,00 (12 km = R$ 45,00). Corrida para agora ou agendada.
+- Solicitação com **busca de endereço, mapa real, rota, distância e preço automáticos** — referência de R$ 15,00 + R$ 2,50/km, mínimo de R$ 35,00; total com Taxa e Seguro (12 km = R$ 51,75). Corrida para agora ou agendada.
 - **Código de segurança** de 4 dígitos para conferir o motorista ao embarcar.
 - Acompanhamento da corrida por etapas, **compartilhar corrida**, botão de emergência e contato com o motorista.
 - Histórico de corridas, avaliação do motorista e suporte dentro do aplicativo.
@@ -62,7 +62,7 @@ Uma plataforma que conecta os dois lados em tempo real:
 - **Corridas disponíveis** ordenadas da mais perto para a mais longe, com valor, distância e carro do cliente antes de aceitar.
 - **Aceite único:** a corrida sai da lista dos outros no instante em que é aceita.
 - Etapas guiadas: a caminho, chegou ao local, dirigindo o carro do cliente, chegou ao destino.
-- **Ganhos** de hoje, da semana e do mês, histórico e suporte.
+- **Ganhos** de hoje, da semana e do mês, histórico e suporte — **80% integral** do valor-base de cada corrida, sem desconto.
 
 ### Pagamento
 
@@ -84,16 +84,22 @@ Quem entra no carro do cliente precisa ser quem diz ser. Por isso o DRIVAH amarr
 
 Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Jurídico e LGPD](docs/JURIDICO-E-LGPD.md)
 
+## ⭐ Piloto Fechado (preferencial) e 🔎 Fiscalização em evidência
+
+- **Piloto Fechado:** aba preferencial no aplicativo (`#/piloto`), sem login, para motoristas verificados e clientes convidados deixarem interesse com consentimento LGPD. Quem está na lista é chamado primeiro.
+- **Mapeamento e Fiscalização:** página pública em evidência (`#/fiscalizacao`) e documento completo com mapa do site, infraestrutura web/PWA/APK, modelo de negócio, verificação, LGPD e pendências declaradas — sem inventar licença, apólice ou confirmação oficial. Detalhes em [Mapeamento e Fiscalização](docs/MAPEAMENTO-E-FISCALIZACAO.md).
+
 ## Modelo de negócio
 
-- **Preço por corrida**, calculado pela distância e mostrado antes de confirmar — sem surpresa para o cliente e sem negociação para o motorista.
+- **Preço por corrida** sobre a referência (R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00): **motorista 80% integral**, **Taxa 30%** e **Seguro 5%**, mostrados ao passageiro como Corrida + Taxa + Seguro = Total. Exemplo de 12 km: R$ 36,00 + R$ 13,50 + R$ 2,25 = **R$ 51,75**.
+- A abertura interna da Taxa (20% aplicativo + 10% Prefeitura do RJ, percentual definido pelo dono) fica registrada para administração/fiscalização; a alíquota municipal deve ser conferida na norma vigente antes da operação comercial, e o seguro da operação ainda será contratado — tudo declarado na página de fiscalização.
 - A plataforma **conecta motorista independente e cliente** e é remunerada por corrida realizada.
 - O motorista não precisa de carro próprio para trabalhar: ele dirige o carro do cliente.
 - Público natural: bares, restaurantes, festas, formaturas, shows, eventos e empresas que querem que clientes e funcionários voltem para casa em segurança com o próprio carro.
 
 ## Tecnologias
 
-Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **31 testes automatizados** cobrindo preço, contas, corridas, aceite único, pagamento, suporte, verificação do motorista e LGPD.
+Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **36 testes automatizados** cobrindo preço 80/30/5, contas, corridas, aceite único, pagamento, suporte, verificação, LGPD, Piloto Fechado e fiscalização.
 
 ## Arquitetura
 
@@ -114,7 +120,7 @@ O preço é calculado no servidor, nunca na tela. Cada usuário enxerga apenas a
 ## Estado atual
 
 - **Sistema real no ar**, com banco online, mapa real e pagamento ativado — fluxo completo testado em produção em 27/12/2026: cliente pede, motorista aceita, corrida conclui, pagamento é gerado e o ganho entra no painel.
-- **Próximo passo: piloto fechado** com motoristas de confiança e clientes conhecidos.
+- **Piloto Fechado aberto para interessados** (aba preferencial no aplicativo), para formar o primeiro grupo com motoristas de confiança e clientes conhecidos.
 - **Verificação do motorista e amarração LGPD/jurídica implementadas:** CNH + leitura facial com aprovação e bloqueio no servidor, termos/privacidade/consentimento publicados e aceites registrados.
 - Evoluções planejadas, declaradas com honestidade: provedor oficial de identidade (confirmação automática), seguro da operação, repasse organizado e aplicativo nas lojas (APK).
 
@@ -128,6 +134,7 @@ O preço é calculado no servidor, nunca na tela. Cada usuário enxerga apenas a
 - [Funcionalidades](docs/FUNCIONALIDADES.md)
 - [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md)
 - [Jurídico e LGPD](docs/JURIDICO-E-LGPD.md)
+- [Mapeamento e Fiscalização](docs/MAPEAMENTO-E-FISCALIZACAO.md)
 - [Boas práticas — 9 documentos](docs/boas-praticas/00-README.md)
 
 ## Autor

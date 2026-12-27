@@ -51,3 +51,15 @@ Verificação documental completa dos motoristas, seguro da operação, repasse 
 Só motorista com CNH válida e verificação aprovada (foto da CNH + leitura
 facial guiada, com consentimento biométrico específico) fica online e
 aceita corridas, com bloqueio no servidor.
+
+## Requisitos 0.4.0 — preço, piloto e fiscalização
+
+- Composição do preço calculada no servidor e gravada por corrida:
+  referência, motorista (80% integral), Taxa (30%), Seguro (5%) e total
+  como soma exata dos componentes em centavos. Passageiro vê Corrida,
+  Taxa, Seguro e Total; motorista vê o seu valor integral.
+- Piloto Fechado preferencial: interesse sem login (nome, e-mail,
+  telefone, tipo motorista/cliente, bairro/cidade, mensagem), consentimento
+  LGPD obrigatório, anti-spam e lista restrita ao admin.
+- Página pública de Mapeamento e Fiscalização com mapa do site,
+  infraestrutura, negócio e pendências honestas.

@@ -39,3 +39,12 @@ Motorista (celular) --/    (contas, veículos,     (corridas, ganhos,
 - Privacidade por desenho: cada usuário vê só as próprias corridas; contato entre cliente e motorista só depois do aceite.
 - Segurança visível: código de 4 dígitos ao embarcar, compartilhar corrida e emergência a um toque.
 - Honestidade de estado: o que é evolução planejada (documentos, seguro, lojas de aplicativo) é declarado como pendência, não como resultado.
+
+## Atualização 0.4.0 — preço 80/30/5, Piloto Fechado e fiscalização
+
+Preço com composição gravada por corrida (motorista 80% integral, Taxa
+30% mostrada só como “Taxa” ao passageiro, Seguro 5% separado; total é a
+soma dos componentes). Aba **Piloto Fechado (preferencial)** com interesse
+sem login e consentimento LGPD. **Mapeamento e Fiscalização** em evidência
+no aplicativo e em `MAPEAMENTO-E-FISCALIZACAO.md`, com pendências
+declaradas (alíquota municipal a conferir; seguro a contratar). 36 testes.

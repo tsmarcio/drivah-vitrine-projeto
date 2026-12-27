@@ -35,7 +35,7 @@
 
 ## Regras que protegem os dois lados
 
-- **Preço no servidor:** base R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00 (12 km = R$ 45,00).
+- **Preço no servidor:** referência R$ 15,00 + R$ 2,50/km, mínimo R$ 35,00; motorista 80% + Taxa 30% + Seguro 5% (12 km: total R$ 51,75).
 - **Aceite único:** dois motoristas não conseguem pegar a mesma corrida.
 - **Cancelamento por etapa:** o cliente cancela antes de a corrida começar a andar; se o motorista desistir antes, o pedido volta para a lista.
 - **Contato protegido:** telefone só é mostrado entre cliente e motorista depois do aceite.
@@ -44,3 +44,12 @@
 ## Estado e evolução
 
 Sistema real no ar, testado em produção. Próximo passo: piloto fechado com motoristas de confiança. Evoluções planejadas: verificação de documentos, seguro da operação, repasse organizado aos motoristas, aplicativo nas lojas e termos completos.
+
+## Atualização 0.4.0 — preço 80/30/5, Piloto Fechado e fiscalização
+
+Preço com composição gravada por corrida (motorista 80% integral, Taxa
+30% mostrada só como “Taxa” ao passageiro, Seguro 5% separado; total é a
+soma dos componentes). Aba **Piloto Fechado (preferencial)** com interesse
+sem login e consentimento LGPD. **Mapeamento e Fiscalização** em evidência
+no aplicativo e em `MAPEAMENTO-E-FISCALIZACAO.md`, com pendências
+declaradas (alíquota municipal a conferir; seguro a contratar). 36 testes.

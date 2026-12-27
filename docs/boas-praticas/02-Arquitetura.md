@@ -37,3 +37,14 @@ Status de verificação do motorista, documentos privados com registro de
 acesso, aceites versionados e trilha de auditoria; camada de provedor de
 identidade preparada para confirmação oficial futura, com conferência
 manual declarada enquanto não houver provedor contratado.
+
+## Arquitetura 0.4.0 — composição, piloto e fiscalização
+
+- Schema versão 3: `rides` ganha colunas de composição do preço
+  (migração idempotente; corridas antigas ficam como legado) e nova
+  tabela `pilot_signups`. `preco_centavos` continua sendo o total cobrado;
+  ganhos somam `valor_motorista_centavos`.
+- `js/fiscalizacao.js` é a fonte única da tela `#/fiscalizacao` nos modos
+  real e demonstração; `docs/MAPEAMENTO-E-FISCALIZACAO.md` é a versão em
+  documento. API pública `POST /api/pilot-signups` e lista admin
+  `GET /api/admin/pilot-signups`.

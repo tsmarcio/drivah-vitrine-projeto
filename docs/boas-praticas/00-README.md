@@ -34,3 +34,20 @@ Próximos passos declarados: piloto fechado com motoristas de confiança, verifi
 
 - [Verificação do motorista](../VERIFICACAO-MOTORISTA.md)
 - [Jurídico e LGPD](../JURIDICO-E-LGPD.md)
+
+## Atualização 0.4.0 — preço 80/30/5, Piloto Fechado e fiscalização
+
+- **Preço novo:** referência R$ 15,00 + R$ 2,50/km (mínimo R$ 35,00);
+  motorista **80% integral**, **Taxa 30%** e **Seguro 5%** sobre a
+  referência. Exemplo 12 km: R$ 36,00 + R$ 13,50 + R$ 2,25 =
+  **R$ 51,75** de total. A abertura interna da Taxa (20% aplicativo +
+  10% Prefeitura do RJ) fica em docs/admin/fiscalização; ao passageiro
+  aparece somente “Taxa”, e o Seguro aparece separado.
+- **Aba Piloto Fechado (preferencial)** em `#/piloto`, sem login, com
+  formulário de interesse e consentimento LGPD; lista só para o admin.
+- **Mapeamento e Fiscalização** em evidência em `#/fiscalizacao` e em
+  `docs/MAPEAMENTO-E-FISCALIZACAO.md`: mapa do site, infraestrutura
+  web/PWA/APK, negócio, verificação, LGPD e pendências declaradas
+  (alíquota municipal a conferir na norma vigente; seguro ainda sem
+  apólice contratada).
+- **36 testes automatizados** verdes.

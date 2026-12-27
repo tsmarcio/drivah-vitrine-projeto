@@ -34,3 +34,14 @@ Primeira corrida paga de verdade confirmando a liberação automática de ponta 
 A suíte automatizada (30 testes) cobre bloqueio de motorista não
 verificado, consentimento obrigatório, CNH vencida, privacidade dos
 documentos, aprovação/reprovação e revogação de consentimento.
+
+## Testes 0.4.0 — 36 testes
+
+- Preço: 12 km = motorista R$ 36,00 + Taxa R$ 13,50 + Seguro R$ 2,25 =
+  total R$ 51,75; mínimo de referência R$ 35,00 (total R$ 40,25);
+  arredondamento com total igual à soma dos componentes e abertura da
+  Taxa fechando no centavo.
+- API: composição gravada na corrida, Mercado Pago cobrando o total,
+  ganhos somando só os 80%, piloto gravando sem login com consentimento,
+  duplicado sem duplicar, admin listando interessados e fiscalização/
+  piloto acessíveis nas rotas dos dois aplicativos.

@@ -35,3 +35,13 @@ Nos dois painéis, a área **Suporte** abre chamado com assunto e mensagem, most
 Após o cadastro, envie a foto da CNH e faça a leitura facial pela câmera
 (celular ou webcam). Aguarde a aprovação para ficar online; se reprovar,
 o motivo aparece na tela para corrigir e reenviar.
+
+## Manual 0.4.0 — preço, piloto e fiscalização
+
+- Ao solicitar e ao pagar, o passageiro vê **Corrida + Taxa + Seguro =
+  Total** (12 km = R$ 51,75). O motorista vê **“Você recebe”** com os 80%
+  integrais nas corridas disponíveis, na corrida e nos ganhos.
+- **Piloto Fechado (preferencial):** aba em destaque no menu e na tela
+  inicial; preencha o interesse sem precisar de conta.
+- **Mapeamento e Fiscalização:** página aberta que explica o site, a
+  infraestrutura, o preço e o que ainda falta, sem maquiagem.
