@@ -20,11 +20,11 @@ JavaScript · HTML · CSS · SQL
 
 | Tela inicial | Solicitar motorista | Corrida em andamento |
 |---|---|---|
-| ![Tela inicial do DRIVAH](imagens/01-tela-inicial.png) | ![Solicitar motorista com busca de endereço](imagens/02-solicitar-motorista.png) | ![Corrida em andamento com mapa e código de segurança](imagens/05-corrida-em-andamento.png) |
+| <img src="imagens/01-tela-inicial.png" width="260" alt="Tela inicial do DRIVAH"> | <img src="imagens/02-solicitar-motorista.png" width="260" alt="Solicitar motorista com busca de endereço"> | <img src="imagens/05-corrida-em-andamento.png" width="260" alt="Corrida em andamento com mapa e código de segurança"> |
 
 | Painel do cliente | Painel do motorista | Pagamento |
 |---|---|---|
-| ![Painel do cliente](imagens/03-painel-cliente.png) | ![Painel do motorista online](imagens/04-painel-motorista.png) | ![Pagamento Pix, cartão ou dinheiro](imagens/06-pagamento.png) |
+| <img src="imagens/03-painel-cliente.png" width="260" alt="Painel do cliente"> | <img src="imagens/04-painel-motorista.png" width="260" alt="Painel do motorista online"> | <img src="imagens/06-pagamento.png" width="260" alt="Pagamento Pix, cartão ou dinheiro"> |
 
 *Telas de demonstração, com dados fictícios de exemplo.*
 
