@@ -82,6 +82,7 @@ Quem entra no carro do cliente precisa ser quem diz ser. Por isso o DRIVAH amarr
 - **CNH confirmada:** número, categoria e validade conferidos, com foto da CNH. CNH vencida bloqueia ficar online e aceitar corridas; vencimento próximo gera alerta.
 - **Leitura facial:** selfie guiada pela câmera do celular ou **webcam do notebook**, com enquadramento do rosto e prova de vida (olhar para a câmera e virar levemente o rosto), comparada com a foto da CNH na conferência.
 - **Bloqueio no servidor:** motorista pendente, em análise ou reprovado não fica online, não vê e não aceita corridas. A conferência é feita em área administrativa restrita à conta do dono (com chave alternativa), e aprovação/reprovação (com motivo) ficam registradas em auditoria.
+- **E-mail validado:** cadastro de passageiro e motorista só libera com código enviado ao e-mail, e a recuperação de senha usa o mesmo código, com validade curta e limites de tentativa.
 - **LGPD de verdade:** Termos de Uso, Política de Privacidade e Termo de Consentimento Biométrico publicados no sistema, sem login; aceite obrigatório no cadastro e registrado com versão e data; consentimento específico para a foto do rosto (dado sensível, art. 11 da LGPD), revogável com apagamento das fotos.
 - **Fotos privadas:** CNH e rosto sem endereço público, acesso só do motorista e da equipe autorizada, com registro de acesso. Telefone e localização entre cliente e motorista só depois do aceite da corrida.
 - **Honestidade:** hoje a conferência é manual pela equipe; consulta oficial automática da CNH e match facial certificado dependem de provedor especializado contratado — a estrutura já está preparada para ligar. Seguro da operação é tratado nos Termos sem inventar cobertura.
@@ -90,7 +91,7 @@ Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Juríd
 
 ## ⭐ Piloto Fechado (preferencial) e 🔎 Fiscalização em evidência
 
-- **Piloto Fechado:** aba preferencial no aplicativo (`#/piloto`), sem login, para motoristas verificados e clientes convidados deixarem interesse com consentimento LGPD. Quem está na lista é chamado primeiro.
+- **Piloto Fechado / motorista preferencial:** combinação do motorista cadastrado e verificado com o cliente que chama pelo **código do motorista** ou pelos **motoristas salvos**. Cada motorista tem um código próprio, curto e fixo, para passar aos clientes; o cliente salva pelo código ou ao fim de uma corrida e chama de novo em “Meus Motoristas”. A chamada aparece primeiro só para esse motorista; se ele recusar, estiver offline ou não responder em 5 minutos, abre para todos, sem custo extra. Telefone só depois do aceite. A aba `#/piloto` explica os dois lados e recebe interesse com consentimento LGPD.
 - **Mapeamento e Fiscalização:** página pública em evidência (`#/fiscalizacao`) e documento completo com mapa do site, infraestrutura web/PWA/APK, modelo de negócio, verificação, LGPD e pendências declaradas — sem inventar licença, apólice ou confirmação oficial. Detalhes em [Mapeamento e Fiscalização](docs/MAPEAMENTO-E-FISCALIZACAO.md).
 
 ## Modelo de negócio
@@ -103,7 +104,7 @@ Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Juríd
 
 ## Tecnologias
 
-Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **42 testes automatizados** cobrindo preço com composição, locomoção do motorista longe, contas, corridas, aceite único, pagamento, suporte, verificação, LGPD, Piloto Fechado e fiscalização.
+Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **Testes automatizados** cobrindo preço com composição, locomoção do motorista longe, motorista preferencial por código/salvos, contas, corridas, aceite único, pagamento, suporte, verificação, LGPD, Piloto Fechado e fiscalização.
 
 ## Arquitetura
 
@@ -124,7 +125,7 @@ O preço é calculado no servidor, nunca na tela. Cada usuário enxerga apenas a
 ## Estado atual
 
 - **Sistema real no ar**, com banco online, mapa real e pagamento ativado — fluxo completo testado em produção em 27/12/2026: cliente pede, motorista aceita, corrida conclui, pagamento é gerado e o ganho entra no painel.
-- **Piloto Fechado aberto para interessados** (aba preferencial no aplicativo), para formar o primeiro grupo com motoristas de confiança e clientes conhecidos.
+- **Piloto Fechado com motorista preferencial** (código do motorista e motoristas salvos), para formar o primeiro grupo com motoristas de confiança e clientes conhecidos.
 - **Verificação do motorista e amarração LGPD/jurídica implementadas:** CNH + leitura facial com aprovação e bloqueio no servidor, termos/privacidade/consentimento publicados e aceites registrados.
 - Evoluções planejadas, declaradas com honestidade: provedor oficial de identidade (confirmação automática), seguro da operação, repasse organizado e aplicativo nas lojas (APK).
 

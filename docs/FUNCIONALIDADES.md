@@ -62,3 +62,12 @@ valor ao aceitar; a corrida fica aguardando e só fecha com a confirmação
 expressa do passageiro em botão próprio. Recusa reabre a corrida sem
 custo e exclui esse motorista dela. Ganhos separam corrida e
 locomoção. 41 testes.
+
+
+## Atualização — motorista preferencial do Piloto Fechado
+
+Motorista cadastrado e verificado tem código próprio para passar aos
+clientes. O cliente chama pelo código ou por um motorista salvo (salvo pelo
+código ou ao fim de uma corrida). A chamada aparece primeiro só para esse
+motorista; recusa, offline ou espera longa abrem para todos, sem custo
+extra. Contato só depois do aceite.

@@ -50,3 +50,17 @@ auditoria de decisões; testes ampliados para 30.
 - Recusa/desistência reabre a corrida sem custo e exclui esse motorista
   dela; ganhos e pagamento incluem a locomoção confirmada.
 - Schema v4 com migração automática; 41 testes automatizados.
+
+
+## Motorista preferencial do Piloto Fechado
+
+- Código próprio e fixo por motorista, motoristas salvos pelo cliente e
+  chamada direcionada com abertura para todos sem custo extra quando o
+  motorista escolhido recusa, está offline ou demora a responder.
+- Imagens das telas em nomes versionados e arquivos do aplicativo
+  versionados, para o aparelho sempre carregar a versão nova.
+
+- Validação de cadastro por código de e-mail para passageiro e motorista
+  e recuperação de senha com o mesmo código, com validade curta e limites.
+- Menu lateral compacto em grade, sem rolagem, e imagens das telas em
+  maior resolução com nomes versionados.
