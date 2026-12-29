@@ -18,6 +18,10 @@ JavaScript · HTML · CSS · SQL
 
 ## Telas principais
 
+Visual preto e amarelo fiel à imagem-modelo do projeto: arte do carro
+amarelo e do motorista na tela inicial, painéis com avatar e itens grandes,
+mapa claro na corrida e Pagamento/Suporte em fundo claro.
+
 | Tela inicial | Solicitar motorista | Corrida em andamento |
 |---|---|---|
 | <img src="imagens/01-tela-inicial.png" width="260" alt="Tela inicial do DRIVAH"> | <img src="imagens/02-solicitar-motorista.png" width="260" alt="Solicitar motorista com busca de endereço"> | <img src="imagens/05-corrida-em-andamento.png" width="260" alt="Corrida em andamento com mapa e código de segurança"> |
@@ -99,7 +103,7 @@ Detalhes: [Verificação do motorista](docs/VERIFICACAO-MOTORISTA.md) · [Juríd
 
 ## Tecnologias
 
-Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **41 testes automatizados** cobrindo preço com composição, locomoção do motorista longe, contas, corridas, aceite único, pagamento, suporte, verificação, LGPD, Piloto Fechado e fiscalização.
+Aplicação web leve e rápida (HTML, CSS e JavaScript), servida por **Cloudflare Workers** com banco **Cloudflare D1** (SQLite). Mapa real com **Leaflet/OpenStreetMap**, rota e distância com **OSRM**, busca de endereço com **Nominatim**. Pagamento com **Mercado Pago Checkout Pro**. Instalável como **PWA** e preparada para virar **APK com Capacitor**. **42 testes automatizados** cobrindo preço com composição, locomoção do motorista longe, contas, corridas, aceite único, pagamento, suporte, verificação, LGPD, Piloto Fechado e fiscalização.
 
 ## Arquitetura
 
