@@ -6,7 +6,7 @@
 
 Aplicativo no estilo Uber para **motorista independente**: a pessoa que bebeu solicita um motorista, que vai até ela e dirige **o carro dela** até em casa, com segurança. O cliente e o carro chegam juntos — sem dirigir alcoolizado, sem deixar o carro na rua e sem voltar no dia seguinte para buscar.
 
-**Sistema no ar:** https://drivah.mtsappjus.workers.dev · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
+**Sistema no ar:** https://drivah.emiteapps.workers.dev · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
 
 ## 🛠️ Ferramentas
 
