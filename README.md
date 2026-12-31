@@ -78,8 +78,6 @@ Visual preto e amarelo fiel à imagem-modelo do projeto: arte do carro
 amarelo e do motorista na tela inicial, painéis com avatar e itens grandes,
 mapa claro na corrida e Pagamento/Suporte em fundo claro.
 
-<img src="imagens/00-montagem-9-telas.svg" width="720" alt="Montagem com as 9 telas do DRIVAH">
-
 | Tela inicial | Tela de login | Tela de cadastro |
 |---|---|---|
 | <img src="imagens/01-tela-inicial.svg" width="260" alt="Tela inicial do DRIVAH"> | <img src="imagens/02-tela-de-login.svg" width="260" alt="Tela de login do DRIVAH"> | <img src="imagens/03-tela-de-cadastro.svg" width="260" alt="Tela de cadastro do DRIVAH"> |
