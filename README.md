@@ -6,7 +6,7 @@
 
 Aplicativo no estilo Uber para **motorista independente**: a pessoa que bebeu solicita um motorista, que vai até ela e dirige **o carro dela** até em casa, com segurança. O cliente e o carro chegam juntos — sem dirigir alcoolizado, sem deixar o carro na rua e sem voltar no dia seguinte para buscar.
 
-**Sistema no ar:** https://drivah.emiteapps.workers.dev · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
+**Vitrine de apresentação:** o sistema está em fase de testes e o acesso ainda não está aberto ao público — esta página mostra somente o visual e o conceito. · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
 
 ## 🛠️ Ferramentas
 
@@ -22,13 +22,19 @@ Visual preto e amarelo fiel à imagem-modelo do projeto: arte do carro
 amarelo e do motorista na tela inicial, painéis com avatar e itens grandes,
 mapa claro na corrida e Pagamento/Suporte em fundo claro.
 
-| Tela inicial | Solicitar motorista | Corrida em andamento |
-|---|---|---|
-| <img src="imagens/01-tela-inicial.png" width="260" alt="Tela inicial do DRIVAH"> | <img src="imagens/02-solicitar-motorista.png" width="260" alt="Solicitar motorista com busca de endereço"> | <img src="imagens/05-corrida-em-andamento.png" width="260" alt="Corrida em andamento com mapa e código de segurança"> |
+<img src="imagens/00-montagem-9-telas.svg" width="720" alt="Montagem com as 9 telas do DRIVAH">
 
-| Painel do cliente | Painel do motorista | Pagamento |
+| Tela inicial | Tela de login | Tela de cadastro |
 |---|---|---|
-| <img src="imagens/03-painel-cliente.png" width="260" alt="Painel do cliente"> | <img src="imagens/04-painel-motorista.png" width="260" alt="Painel do motorista online"> | <img src="imagens/06-pagamento.png" width="260" alt="Pagamento Pix, cartão ou dinheiro"> |
+| <img src="imagens/01-tela-inicial.svg" width="260" alt="Tela inicial do DRIVAH"> | <img src="imagens/02-tela-de-login.svg" width="260" alt="Tela de login do DRIVAH"> | <img src="imagens/03-tela-de-cadastro.svg" width="260" alt="Tela de cadastro do DRIVAH"> |
+
+| Solicitar motorista | Painel do cliente | Painel do motorista |
+|---|---|---|
+| <img src="imagens/04-solicitar-motorista.svg" width="260" alt="Solicitar motorista no DRIVAH"> | <img src="imagens/05-painel-do-cliente.svg" width="260" alt="Painel do cliente do DRIVAH"> | <img src="imagens/06-painel-do-motorista.svg" width="260" alt="Painel do motorista do DRIVAH"> |
+
+| Corrida em andamento | Pagamento | Suporte |
+|---|---|---|
+| <img src="imagens/07-corrida-em-andamento.svg" width="260" alt="Corrida em andamento no DRIVAH"> | <img src="imagens/08-pagamento.svg" width="260" alt="Tela de pagamento do DRIVAH"> | <img src="imagens/09-suporte.svg" width="260" alt="Tela de suporte do DRIVAH"> |
 
 *Telas de demonstração, com dados fictícios de exemplo.*
 
